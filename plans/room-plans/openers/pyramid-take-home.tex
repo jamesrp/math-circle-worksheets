@@ -1,0 +1,26 @@
+% Take-home slip for December 9, 2026, the last fall circle: one per child, with the two-piece
+% tetrahedron puzzle James 3D-prints as the farewell gift (decided December 1, 2026).
+% Four slips per Letter page. Build in a scratch directory: pdflatex pyramid-take-home.tex, then copy to
+% ../2026-12-09-pyramid-slip.pdf
+% Facts: the two pieces are a regular tetrahedron cut by the plane through the midpoints of four of its
+% edges; that cross-section is a square, so each piece has one square face, and the solution puts the two
+% square faces together, one turned a quarter turn against the other.
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}
+\usepackage{tikz}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\slip}{\begin{minipage}[t][0.22\textheight][t]{\linewidth}
+{\Large\bfseries A puzzle to take home}\par\medskip
+{\large Make a pyramid from these two pieces. Every face of the finished pyramid is a triangle, and all four are the same size.}\par\medskip
+\textbf{For grown-ups, only if it's needed:} look for the square face on each piece. The square faces go together, with one piece turned a quarter turn.\par\smallskip
+\textbf{A question to keep:} a pyramid has only triangle faces. How can cutting it in two leave a square?\par
+\vfill
+{\small Bellingham Math Circle / Fall 2026 / Thank you for a great season!}
+\end{minipage}}
+\newcommand{\cut}{\par\vfill\noindent\begin{tikzpicture}\draw[dashed,gray] (0,0)--(\linewidth,0);\end{tikzpicture}\par\vfill}
+\begin{document}
+\slip\cut\slip\cut\slip\cut\slip
+\end{document}
