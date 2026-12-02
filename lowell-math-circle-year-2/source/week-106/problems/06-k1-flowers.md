@@ -7,7 +7,7 @@ page = "new"
 +++
 
 ## prompt
-Each petal is a country, and so is the middle. Color each flower with as few pencils as you can. Write how many pencils you used.
+Each petal is a country, and so is the middle. Color each flower with as few colors as you can. Write how many colors you used.
 
 ## text
 \vspace{0.6cm}

@@ -16,14 +16,14 @@ James's worry (November 20) was that map coloring is only "color some islands" a
 
 The rule: countries that share a border get different colors; countries that meet only at a corner point may match.
 
-- **Scribble maps (K–1 Problems 1–3, 2–5 Problems 1, 2 and 8).** Lines that run edge to edge and loops that close up always make a two-color map. Why, in children's words: crossing any one line switches you from one side of it to the other, so color each country by whether you crossed an even or odd number of lines to get there. A line that stops partway breaks it: a "T" or "Y" of lines makes three countries that all touch (2–5 Problem 3, K–1 Problem 4). K–1 Problem 10 asks them to draw maps that need 3 and 4 pencils: a "Y" and a flower with 5 petals are the quick answers.
+- **Scribble maps (K–1 Problems 1–3, 2–5 Problems 1, 2 and 8).** Lines that run edge to edge and loops that close up always make a two-color map. Why, in children's words: crossing any one line switches you from one side of it to the other, so color each country by whether you crossed an even or odd number of lines to get there. A line that stops partway breaks it: a "T" or "Y" of lines makes three countries that all touch (2–5 Problem 3, K–1 Problem 4). K–1 Problem 10 asks them to draw maps that need 3 and 4 colors: a "Y" and a flower with 5 petals are the quick answers.
 - **Rings (K–1 Problems 5–6, 2–5 Problems 4–5).** A ring round a lake: even needs 2, odd needs 3, because colors going round must alternate. A middle country touches the whole ring, so add one: middle with an even ring needs 3, with an odd ring needs 4. So a ring of 20 needs 2, a ring of 25 needs 3; a middle with a ring of 100 needs 3, with 101 needs 4.
 - **All-touching countries (2–5 Problems 9–10).** Four countries that all touch: a center with three around it. Five is impossible on a flat page. Problem 10's map (a middle with a ring of 5) needs four colors but has no four countries that all touch: any four of them include two ring countries that are not next to each other. Needing four colors is not the same as having four all-touching countries.
 - **Needs five (2–5 Problem 11).** Every flat map can be colored with four colors (the four color theorem; Appel and Haken 1976, with a computer). Nobody will win; let them try, and tell them adults know it is impossible only after a good attempt. Real example: the US map needs four because Nevada has a ring of 5 neighbors.
 - **Painter and Spoiler (K–1 Problems 7–9, 2–5 Problems 6–7, finale).** Players take turns coloring a country with a color that does not clash; the Spoiler wins if some empty country gets stuck (its neighbors already use every color). Checked by computer over every line of play:
   - K–1, a strip of 4 squares with 2 colors: the Spoiler wins when the Painter goes first (Problem 7), the Painter wins when the Spoiler goes first (Problem 8). A ring of 4 round a pond (Problem 9) is the same: whoever goes second can always win. Spoiler's trick: color the square two away from the Painter's in the other color; the square between is stuck.
   - Tic-tac-toe map with 3 colors: the Spoiler wins whoever goes first. The idea: get three different colors around one empty square, often the middle. With 4 colors the Painter wins whoever goes first.
-- **Donut world (2–5 Problems 12–14).** Leaving one edge brings you back on the opposite edge. Problem 12's boards need 2 (four stripes), 3 (three stripes), 2 (4-by-4 grid) and 3 (3-by-3 grid): on the donut, three stripes wrap into an odd ring, though flat they need only 2 (checked). Problem 13 asks for 5, then 6, all-touching countries; 7 is the most. Problem 14's 7-country map has every country touching all six others (21 pairs, checked), so it needs 7 colors. A tube (left and right joined only) gives nothing new; the top-and-bottom join is what makes the donut.
+- **Donut world (2–5 Problems 12–14).** Problem 12 opens with a picture of its first board folded up: glue B (top to bottom) and the board rolls into a tube whose rings are the stripes; glue A (the tube's ends) and it closes into a donut cut into four slices. Leaving one edge brings you back on the opposite edge. Problem 12's boards need 2 (four stripes), 3 (three stripes), 2 (4-by-4 grid) and 3 (3-by-3 grid): on the donut, three stripes wrap into an odd ring, though flat they need only 2 (checked). Problem 13 asks for 5, then 6, all-touching countries; 7 is the most. Problem 14's 7-country map has every country touching all six others (21 pairs, checked), so it needs 7 colors. A tube (left and right joined only) gives nothing new; the top-and-bottom join is what makes the donut.
 
 ## Prep checklist
 
@@ -31,11 +31,11 @@ The rule: countries that share a border get different colors; countries that mee
 
 Print single-sided on Letter paper at 100% ("Actual size"). Everything prints in black and white; children add the color.
 
-- [ ] [K–1 packet](../../lowell-math-circle-year-2/week-106/week-106-k-1.pdf) (footer W106-k-1-v2), 12 pages: pages 1–10, 5 copies, not stapled (an adult hands out a page or two at a time); pages 11–12 (spare copies of maps for a second try), 3 copies
-- [ ] [Grades 2–5 packet](../../lowell-math-circle-year-2/week-106/week-106-grades-2-5.pdf) (footer W106-grades-2-5-v1), 12 pages: pages 1–9 (Problems 1–11), 11 copies, stapled; pages 10–12 (donut world, Problems 12–14), 5 copies, for whoever reaches them
+- [ ] [K–1 packet](../../lowell-math-circle-year-2/week-106/week-106-k-1.pdf) (footer W106-k-1-v3), 12 pages: pages 1–10, 5 copies, not stapled (an adult hands out a page or two at a time); pages 11–12 (spare copies of maps for a second try), 3 copies
+- [ ] [Grades 2–5 packet](../../lowell-math-circle-year-2/week-106/week-106-grades-2-5.pdf) (footer W106-grades-2-5-v2), 12 pages: pages 1–9 (Problems 1–11), 11 copies, stapled; pages 10–12 (donut world, Problems 12–14), 5 copies, for whoever reaches them
 - [ ] [Opener sheet](2026-12-02-map-coloring-opener.pdf), 2 pages, cut in half: page 1 (the main puzzle, two per page) 6 copies; page 2 (easier on top, harder below) 3 copies
 - [ ] This room plan: one per adult (3)
-- [ ] Colored pencils: a set of at least 7 colors per pair (6 sets; the donut map needs 7). For K–1, also two thick pencils or crayons of very different colors per child for Problems 1–3 and the games; from Problem 4 on they need at least four colors.
+- [ ] Colored pencils: a set of at least 7 colors per pair (6 sets; the donut map needs 7). K–1 pages say how many colors to use: 2 for Problems 1–3, up to 4 for Problems 4–6, 2 for the games (Problems 7–9). Two thick pencils or crayons of very different colors per K–1 child make the 2-color problems easier to see.
 - [ ] Construction paper, whole sheets: 7 red, 7 blue, 5 yellow, 5 green (for the human ring and the finale)
 - [ ] Masking tape for the floor grid; a whiteboard and two or three markers for the launch
 - [ ] Two early-finisher cards, handwritten (text below)
@@ -51,7 +51,7 @@ Prep time: about 15 minutes to print and cut the opener sheet, 5 to count the pa
 - **On the whiteboard,** copy the opener's six-country island (a rectangle split as on the sheet: Ant across the top left, Bear top right and down the right side, Cat down the left, Dog in the middle, Eel a small square, Fox the bottom right corner).
 - On every table: opener half-sheets and pencils, so the first child in starts on the puzzle; colored pencils; packet page 1 face down.
 - Early-finisher cards:
-  - K–1: "Draw a flower with as many petals as you like. Can your partner color it with 3 pencils?"
+  - K–1: "Draw a flower with as many petals as you like. Can your partner color it with 3 colors?"
   - 2–5: "Draw a map your partner can't color with 3 colors. Can they do it with 4?"
 
 ## Opener: paint the island (8 minutes)
@@ -99,8 +99,8 @@ A soft logic puzzle on the tables as children arrive. An adult reads the clues a
 
 - A table finishes early: hand out its early-finisher card.
 - A child says "two colors don't work" on a scribble map: "Show me the two countries that clash." Usually one was miscolored; if a line stops partway, that's the discovery 2–5 Problem 3 and K–1 Problem 4 want.
-- K–1 coloring is slow: point to the page's rule, a quick scribble in each country is enough, or have partners split the map; the question is whether two pencils are enough, not finishing. For pacing, the four maps of K–1 Problems 1–2 have about 30 countries in all, two or three minutes of scribbling for a pair.
-- K–1 lines in Problem 3 come out wobbly or stop short: that is fine. A line that stops in the middle of a country changes nothing (it does not split anything), and a wobbly line is still a line. Only a line that stops exactly on another line makes a "T" that needs a third pencil, which is Problem 4's surprise arriving early: say so. For a child who can't steer a line to the edge, say "keep going until you bump the side", let them do the loops box first (any closed scribble works), or let a partner hold the page.
+- K–1 coloring is slow: point to the page's rule, a quick scribble in each country is enough, or have partners split the map; the question is whether two colors are enough, not finishing. For pacing, the four maps of K–1 Problems 1–2 have about 30 countries in all, two or three minutes of scribbling for a pair.
+- K–1 lines in Problem 3 come out wobbly or stop short: that is fine. A line that stops in the middle of a country changes nothing (it does not split anything), and a wobbly line is still a line. Only a line that stops exactly on another line makes a "T" that needs a third color, which is Problem 4's surprise arriving early: say so. For a child who can't steer a line to the edge, say "keep going until you bump the side", let them do the loops box first (any closed scribble works), or let a partner hold the page.
 - The human ring gets silly: "Pencils down" signal works here too (sheets on heads), then go straight to the middle-country step.
 - Finale: with 3 colors the Spoilers can always win whoever goes first, and with 4 the Painters always can (checked). Do not say so; ask afterwards "Which team would you rather be with three colors? With four?"
 - No floor space: play the finale on the whiteboard with markers in a 3-by-3 grid.

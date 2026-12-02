@@ -7,7 +7,7 @@ page = "new"
 +++
 
 ## prompt
-Color the countries around each pond with as few pencils as you can. Leave the pond white. Write how many pencils you used.
+Color the countries around each pond with as few colors as you can. Leave the pond white. Write how many colors you used.
 
 ## text
 \vspace{0.6cm}

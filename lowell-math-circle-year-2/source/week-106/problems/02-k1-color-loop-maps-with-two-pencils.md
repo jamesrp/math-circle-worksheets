@@ -1,13 +1,13 @@
 +++
 id = "w106.k1-color-loop-maps-with-two-pencils"
-title = "Color loop maps with two pencils"
+title = "Color loop maps with two colors"
 grades = ["K-1"]
 route = "first"
 page = "new"
 +++
 
 ## prompt
-Color each map with your two thick pencils. The space around the shapes is a country too.
+Color each map. The space around the shapes is a country too.
 
 ## text
 \vspace{0.5cm}

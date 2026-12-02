@@ -7,7 +7,7 @@ page = "new"
 +++
 
 ## prompt
-In the top box, draw lines that go all the way across the box, from one side to another side. In the bottom box, draw loops that cross each other. Then color each map with your two thick pencils.
+In the top box, draw lines that go all the way across the box, from one side to another side. In the bottom box, draw loops that cross each other. Then color each map.
 
 ## text
 \vspace{0.3cm}

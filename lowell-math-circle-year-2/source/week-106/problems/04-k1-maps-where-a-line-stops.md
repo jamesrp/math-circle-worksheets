@@ -7,7 +7,7 @@ page = "new"
 +++
 
 ## prompt
-Color each map with as few pencils as you can. Use more pencils if you need them. Write how many pencils you used.
+Use up to 4 colors for Problems 4, 5 and 6. Color each map with as few colors as you can. Write how many colors you used.
 
 ## text
 \vspace{0.8cm}
