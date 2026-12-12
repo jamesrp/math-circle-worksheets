@@ -5,7 +5,7 @@ Used by hexaflexagon_check.py (the facts in the plan) and hexaflexagon_templates
 (the step pictures on the strip pages are drawn from its folded states).
 
 Known limit: the flex rule reproduces the three-face flexagon exactly (its face labels
-match Anthony, Bauer and Pan's arXiv:1704.07775) but lets the six-face flexagon open in
+match those in "Constructing and Counting Hexaflexagons", arXiv:1704.07775) but lets the six-face flexagon open in
 more ways than real paper does, so its six-face face map is not used; the plan cites
 Gardner for that map.
 
