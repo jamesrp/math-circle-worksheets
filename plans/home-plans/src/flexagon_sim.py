@@ -2,8 +2,12 @@
 """A flat-folding simulator for straight-strip hexaflexagons.
 
 Used by hexaflexagon_check.py (the facts in the plan) and hexaflexagon_templates.py
-(the printed strips take their face labels from here, so the labels printed are the
-labels checked).
+(the step pictures on the strip pages are drawn from its folded states).
+
+Known limit: the flex rule reproduces the three-face flexagon exactly (its face labels
+match Anthony, Bauer and Pan's arXiv:1704.07775) but lets the six-face flexagon open in
+more ways than real paper does, so its six-face face map is not used; the plan cites
+Gardner for that map.
 
 Model. Paper is a strip of equilateral triangles hinged edge to edge. Every triangle
 keeps its own three named corners; the simulator moves corners by reflections, so a
